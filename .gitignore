@@ -1,0 +1,8 @@
+# Made by the build
+linux/themes/
+windows/gen/
+windows/test/
+windows/*.exe
+windows/app.res
+__pycache__/
+*.zip

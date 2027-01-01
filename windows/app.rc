@@ -1,0 +1,16 @@
+#include <windows.h>
+1 ICON "gen/Yellow.ico"
+2 ICON "gen/White.ico"
+3 ICON "gen/Red.ico"
+1 RT_MANIFEST "app.manifest"
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+FILETYPE VFT_APP
+{ BLOCK "StringFileInfo" { BLOCK "040904B0" {
+ VALUE "FileDescription", "Battery Cursor"
+ VALUE "ProductName", "Battery Cursor"
+ VALUE "FileVersion", "0.1.0"
+ VALUE "ProductVersion", "0.1.0"
+ VALUE "OriginalFilename", "BatteryCursor.exe"
+} } BLOCK "VarFileInfo" { VALUE "Translation", 0x409, 1200 } }
